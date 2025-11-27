@@ -7,7 +7,7 @@ This project implements:
 - JSON/CSV question import  
 - Clean design using patterns and SOLID principles  
 
-## 📘 Pages
+## Pages
 - [Design](Design)
 - [SOLID Principles](SOLID)
 - [Implementation](Implementation)
